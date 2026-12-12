@@ -72,3 +72,5 @@ cmapss_simulator/data/*
 # ==============================================================================
 
 simulator_backup.txt
+# exported commit history dump
+full_history.txt
